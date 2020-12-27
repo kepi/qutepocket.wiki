@@ -1,5 +1,5 @@
-You should be authorized now, maybe, probably...
+Your **qutepocket** should be authorized now. Maybe, probably...
 
-Just close this page and try to use **qutepocket** again.
+You can close this page and try to save something into your *Pocket*, just use the keybinding you configured again.
 
 Happy reading!
